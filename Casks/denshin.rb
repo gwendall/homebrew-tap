@@ -4,8 +4,8 @@
 #
 #   brew install --cask gwendall/tap/denshin
 cask "denshin" do
-  version "0.0.77"
-  sha256 "1364bf2f277bb0b5b064196be3ad94694da2d966360d1b9993c702c0fa1563c4"
+  version "0.0.78"
+  sha256 "71d69b5ca4896e2f7e7c32f17c8f37a67fb38c6e8bcbbff4cb4a20feb4b3208d"
 
   url "https://files.denshin.dev/v#{version}/Denshin.zip"
   name "Denshin"
