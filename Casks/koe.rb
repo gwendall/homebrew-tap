@@ -2,8 +2,8 @@
 # workflow (.github/workflows/release.yml), which fills in the version and the
 # zip's checksum.
 cask "koe" do
-  version "2.4.1"
-  sha256 "1447b9fb8827a581422918e0b85ff39c152d49f0e6c7f457502b5dd46df72343"
+  version "2.5.0"
+  sha256 "db654714668535aca611c5cc2e62d3bfb6f7ce0451973d44b1b002e8f658921c"
 
   url "https://files.koe.fm/v#{version}/Koe.zip"
   name "Koe"
